@@ -1,0 +1,9 @@
+{
+  "parent_frame": "base_link",
+  "child_frame": "laser",
+  "translation_m": {
+    "x": 0.15,
+    "y": 0.05
+  },
+  "yaw_deg": 30.0
+}
